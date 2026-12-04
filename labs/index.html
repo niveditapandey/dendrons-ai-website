@@ -361,6 +361,42 @@
             .footer-content { grid-template-columns: 1fr; gap: 40px; }
             .labs-stats { grid-template-columns: repeat(3, 1fr); }
         }
+    
+        /* Private-demo notice */
+        .demo-notice {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            margin-top: 28px;
+            max-width: 940px;
+            background: #ffffff;
+            border: 1px solid #dbeafe;
+            border-left: 3px solid #2563eb;
+            border-radius: 12px;
+            padding: 18px 22px;
+            box-shadow: 0 4px 14px rgba(37,99,235,0.08);
+        }
+        .demo-notice p { margin: 0; font-size: 15px; line-height: 1.6; color: #334155; }
+        .demo-notice p strong { color: #1e3a8a; }
+        .demo-notice p a { color: #2563eb; font-weight: 600; text-decoration: none; }
+        .demo-notice p a:hover { text-decoration: underline; }
+        .demo-notice-btn {
+            flex-shrink: 0;
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            color: #fff;
+            padding: 11px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+        .demo-notice-btn:hover { opacity: 0.88; }
+        .suite-card-private { cursor: default; }
+        @media (max-width: 768px) {
+            .demo-notice { flex-direction: column; align-items: flex-start; }
+        }
     </style>
 </head>
 <body>
@@ -382,6 +418,10 @@
         <div class="container">
             <h1>Dendrons Labs</h1>
             <p class="disclaimer">Demos built after discovery with real customers and prospects. Early-stage work we are exploring ahead of the market. Not currently sold or supported.</p>
+            <div class="demo-notice" role="note">
+                <p><strong>Demos are private by design.</strong> They work with sensitive scenarios, so each one is shown in a guided walkthrough, on request. To schedule a demo, write to <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons%20Labs">np@dendrons.ai</a>.</p>
+                <a class="demo-notice-btn" href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons%20Labs">Schedule a demo</a>
+            </div>
         </div>
     </div>
 
@@ -391,33 +431,33 @@
             <div class="suites-grid">
 
                 <!-- getHeard -->
-                <div onclick="location.href='https://intelligence.dendrons.ai'" class="suite-card suite-card-intel">
+                <div class="suite-card suite-card-intel suite-card-private">
                     <div class="sc-badge-wrap"><span class="suite-badge suite-badge-intelligence">Intelligence suite</span></div>
                     <h3>getHeard</h3>
                     <div class="sc-tagline">Know what's being said. Know what people actually think.</div>
                     <p>Media intelligence and stakeholder research for government, public affairs, and research teams - from raw signal to prioritised action.</p>
                     <div class="suite-products">
-                        <a href="https://pulse.dendrons.ai" class="suite-product-pill" onclick="event.stopPropagation()">Pulse</a>
-                        <a href="https://getheardvoice.dendrons.ai" class="suite-product-pill" onclick="event.stopPropagation()">Voice</a>
+                        <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard%20Pulse" class="suite-product-pill" title="Request a private demo">Pulse</a>
+                        <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard%20Voice" class="suite-product-pill" title="Request a private demo">Voice</a>
                     </div>
-                    <a href="https://intelligence.dendrons.ai" class="suite-cta" onclick="event.stopPropagation()">Explore suite →</a>
+                    <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getHeard" class="suite-cta">Request this demo →</a>
                 </div>
 
                 <!-- getBookings -->
-                <div onclick="location.href='https://conversion.dendrons.ai'" class="suite-card suite-card-conv">
+                <div class="suite-card suite-card-conv suite-card-private">
                     <div class="sc-badge-wrap"><span class="suite-badge suite-badge-conversion">Conversion suite</span></div>
                     <h3>getBookings + Newton</h3>
                     <div class="sc-tagline">Turn high-intent searches into confirmed visits.</div>
                     <p>Two AI agents that close the gap between online interest and in-person commitment. getBookings hunts outbound. Newton catches every inbound call.</p>
                     <div class="suite-products">
-                        <a href="https://getbookings.dendrons.ai" class="suite-product-pill" onclick="event.stopPropagation()">getBookings</a>
-                        <a href="https://newton.dendrons.ai" class="suite-product-pill" onclick="event.stopPropagation()">Newton</a>
+                        <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getBookings" class="suite-product-pill" title="Request a private demo">getBookings</a>
+                        <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Dendrons%20Newton" class="suite-product-pill" title="Request a private demo">Newton</a>
                     </div>
-                    <a href="https://conversion.dendrons.ai" class="suite-cta" onclick="event.stopPropagation()">Explore suite →</a>
+                    <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20getBookings%20%2B%20Newton" class="suite-cta">Request this demo →</a>
                 </div>
 
                 <!-- Agentic Commerce Suite -->
-                <div onclick="location.href='https://agenticcommerce.dendrons.ai'" class="suite-card suite-card-commerce">
+                <div class="suite-card suite-card-commerce suite-card-private">
                     <div class="sc-badge-wrap"><span class="suite-badge suite-badge-commerce">Agentic Commerce</span></div>
                     <h3>Agentic Commerce Suite</h3>
                     <div class="sc-tagline">Get found, get bought, get trusted by AI agents.</div>
@@ -427,7 +467,7 @@
                         <div><strong style="font-size:13px; color:#92400e;">TransactReady</strong> <span style="font-size:13px; color:#718096;">- adds the agent-accessible APIs and structured schemas an AI needs to complete a purchase on a customer's behalf.</span></div>
                         <div><strong style="font-size:13px; color:#92400e;">TrustReady</strong> <span style="font-size:13px; color:#718096;">- builds the trust signals - verified identity, policy, audit trail - that enterprise buyers require before allowing agents to transact.</span></div>
                     </div>
-                    <a href="https://agenticcommerce.dendrons.ai" class="suite-cta" style="margin-top:18px;" onclick="event.stopPropagation()">Explore suite →</a>
+                    <a href="mailto:np@dendrons.ai?subject=Demo%20request%3A%20Agentic%20Commerce%20Suite" class="suite-cta" style="margin-top:18px;">Request this demo →</a>
                 </div>
 
                 <!-- NitiScope -->
