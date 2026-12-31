@@ -393,6 +393,10 @@
             transition: opacity 0.2s;
         }
         .demo-notice-btn:hover { opacity: 0.88; }
+        .suite-card-industrial { grid-column: 1 / -1; }
+        .suite-badge-industrial { background: linear-gradient(90deg, #0e7490, #0891b2); color: #fff; }
+        .suite-card-industrial::before { background: linear-gradient(90deg, #0e7490, #0891b2); }
+        .suite-card-industrial .sc-tagline, .suite-card-industrial .suite-cta { color: #0e7490; }
         .suite-card-private { cursor: default; }
         @media (max-width: 768px) {
             .demo-notice { flex-direction: column; align-items: flex-start; }
@@ -482,6 +486,20 @@
                         <div><div class="labs-stat-n">34%</div><div class="labs-stat-l">of awards land on exactly 3 bids</div></div>
                     </div>
                     <a href="https://nitiscope.com" class="suite-cta" onclick="event.stopPropagation()">Explore at nitiscope.com →</a>
+                </div>
+
+                <!-- Industrial AI -->
+                <div class="suite-card suite-card-industrial suite-card-private">
+                    <div class="sc-badge-wrap"><span class="suite-badge suite-badge-industrial">Exploring</span></div>
+                    <h3>Industrial AI</h3>
+                    <div class="sc-tagline">Mining, steel and manufacturing companies in Southeast Asia</div>
+                    <p>Teams want AI for quality, safety and maintenance, but it is hard to know where to start. We are exploring this: an envisioning session for your leadership team, choosing the most urgent use case and taking it into a pilot.</p>
+                    <div class="suite-products">
+                        <span class="suite-product-pill">AI envisioning</span>
+                        <span class="suite-product-pill">Use case selection</span>
+                        <span class="suite-product-pill">Pilots</span>
+                    </div>
+                    <a href="mailto:np@dendrons.ai?subject=Industrial%20AI" class="suite-cta">Talk to us →</a>
                 </div>
 
             </div>
